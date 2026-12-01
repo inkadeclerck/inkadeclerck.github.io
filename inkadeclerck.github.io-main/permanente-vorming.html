@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="nl"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Buitenschoolse activiteiten en permanente vorming van Inka Declerck.">
+<title>Permanente Vorming — Inka Declerck</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css"><script src="assets/js/main.js" defer></script><style>
+/* Alleen de activiteitentegels op deze pagina. */
+.activity-tile { position: relative; isolation: isolate; overflow: hidden; }
+.activity-tile::before {
+  content: ""; position: absolute; inset: 0; z-index: -1;
+  background: var(--tile-image) center / cover no-repeat;
+  opacity: .20; pointer-events: none; transition: opacity .25s ease;
+}
+.activity-tile:hover::before, .activity-tile:focus-visible::before { opacity: 0; }
+</style></head>
+<body>
+<header class="site-header"><a class="brand" href="index.html">Inka Declerck</a><button class="menu-toggle" aria-label="Menu openen" aria-expanded="false">☰</button>
+<nav class="main-nav" aria-label="Hoofdnavigatie"><a href="index.html">Home</a><a class="active" href="permanente-vorming.html">Permanente Vorming</a><a href="over-mij.html">Over mij</a><a href="contact.html">Contact</a></nav></header>
+<main>
+<section class="page-banner"><p class="eyebrow">Leren buiten de les</p><h1>Buitenschoolse Activiteiten</h1><p>Ervaringen die mijn blik verruimen en mijn kennis verdiepen.</p></section>
+<div class="wide-image"><img src="assets/images/activiteiten-banner.jpg" alt="Vervang door een brede foto die bij je activiteiten past"></div>
+<section class="section-wrap activity-intro"><p class="eyebrow">Permanente vorming</p><h2>Blijven ontdekken.</h2><p>Naast mijn opleiding vind ik het belangrijk om nieuwe ervaringen op te doen, mijn interesses te verkennen en mezelf zowel persoonlijk als professioneel te blijven ontwikkelen. Hieronder vind je een overzicht van mijn activiteiten. Klik op een tegel om later meer te lezen over de ervaring.</p></section>
+<section class="tiles-section section-wrap"><div class="tiles-grid">
+<a class="activity-tile" style="--tile-image: url('assets/images/tile-backgrounds/tile-01.svg')" href="activiteiten/activiteit-01.html"><span class="tile-number">01</span><h3>Batibouw</h3><span class="tile-arrow" aria-hidden="true">↗</span></a>
+<a class="activity-tile" style="--tile-image: url('assets/images/tile-backgrounds/tile-02.svg')" href="activiteiten/activiteit-02.html"><span class="tile-number">02</span><h3>Architectuurwandeling</h3><span class="tile-arrow" aria-hidden="true">↗</span></a>
+<a class="activity-tile" style="--tile-image: url('assets/images/tile-backgrounds/tile-03.svg')" href="activiteiten/activiteit-03.html"><span class="tile-number">03</span><h3>Lezing IPI</h3><span class="tile-arrow" aria-hidden="true">↗</span></a>
+<a class="activity-tile" style="--tile-image: url('assets/images/tile-backgrounds/tile-04.svg')" href="activiteiten/activiteit-04.html"><span class="tile-number">04</span><h3>BIS-beurs</h3><span class="tile-arrow" aria-hidden="true">↗</span></a>
+<a class="activity-tile" style="--tile-image: url('assets/images/tile-backgrounds/tile-05.svg')" href="activiteiten/activiteit-05.html"><span class="tile-number">05</span><h3>Vredegerecht Deinze</h3><span class="tile-arrow" aria-hidden="true">↗</span></a>
+<a class="activity-tile" style="--tile-image: url('assets/images/tile-backgrounds/tile-06.svg')" href="activiteiten/activiteit-06.html"><span class="tile-number">06</span><h3>Maison Horta</h3><span class="tile-arrow" aria-hidden="true">↗</span></a>
+<a class="activity-tile" style="--tile-image: url('assets/images/tile-backgrounds/tile-07.svg')" href="activiteiten/activiteit-07.html"><span class="tile-number">07</span><h3>Maison Hannon</h3><span class="tile-arrow" aria-hidden="true">↗</span></a>
+<a class="activity-tile" style="--tile-image: url('assets/images/activiteit8/activiteit8-1.jpg')" href="activiteiten/activiteit-08.html"><span class="tile-number">08</span><h3>Lezing Bart De Wever — Ons verleden als sleutel tot de stad van morgen</h3><span class="tile-arrow" aria-hidden="true">↗</span></a>
+<a class="activity-tile" style="--tile-image: url('assets/images/tile-backgrounds/tile-09.svg')" href="activiteiten/activiteit-09.html"><span class="tile-number">09</span><h3>Kijkstage bij Vizit Vastgoed</h3><span class="tile-arrow" aria-hidden="true">↗</span></a>
+<a class="activity-tile" style="--tile-image: url('assets/images/tile-backgrounds/tile-10.svg')" href="activiteiten/activiteit-10.html"><span class="tile-number">10</span><h3>Lezing Peter Lacoere — Van groei naar grens</h3><span class="tile-arrow" aria-hidden="true">↗</span></a>
+<a class="activity-tile" style="--tile-image: url('assets/images/tile-backgrounds/tile-11.svg')" href="activiteiten/activiteit-11.html"><span class="tile-number">11</span><h3>Stadswandeling Sint-Niklaas</h3><span class="tile-arrow" aria-hidden="true">↗</span></a>
+</div></section>
+</main>
+<footer class="site-footer"><a class="footer-brand" href="index.html">Inka Declerck</a><span>Portfolio · Permanente Vorming</span><a href="contact.html">Neem contact op ↗</a></footer>
+</body></html>
